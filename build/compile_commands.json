@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/HP/Desktop/CEXamples/build",
+  "command": "E:\\MSYS2\\ucrt64\\bin\\cc.exe -o CMakeFiles\\hello.dir\\hello.c.obj -c C:\\Users\\HP\\Desktop\\CEXamples\\hello.c",
+  "file": "C:/Users/HP/Desktop/CEXamples/hello.c",
+  "output": "C:/Users/HP/Desktop/CEXamples/build/CMakeFiles/hello.dir/hello.c.obj"
+}
+]
